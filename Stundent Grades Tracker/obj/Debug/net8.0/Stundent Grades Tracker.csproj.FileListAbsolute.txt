@@ -1,0 +1,14 @@
+E:\backend course\session4\Stundent Grades Tracker\bin\Debug\net8.0\Stundent Grades Tracker.exe
+E:\backend course\session4\Stundent Grades Tracker\bin\Debug\net8.0\Stundent Grades Tracker.deps.json
+E:\backend course\session4\Stundent Grades Tracker\bin\Debug\net8.0\Stundent Grades Tracker.runtimeconfig.json
+E:\backend course\session4\Stundent Grades Tracker\bin\Debug\net8.0\Stundent Grades Tracker.dll
+E:\backend course\session4\Stundent Grades Tracker\bin\Debug\net8.0\Stundent Grades Tracker.pdb
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\Stundent Grades Tracker.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\Stundent Grades Tracker.AssemblyInfoInputs.cache
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\Stundent Grades Tracker.AssemblyInfo.cs
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\Stundent Grades Tracker.csproj.CoreCompileInputs.cache
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\Stundent Grades Tracker.dll
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\refint\Stundent Grades Tracker.dll
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\Stundent Grades Tracker.pdb
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\Stundent Grades Tracker.genruntimeconfig.cache
+E:\backend course\session4\Stundent Grades Tracker\obj\Debug\net8.0\ref\Stundent Grades Tracker.dll
