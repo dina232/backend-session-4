@@ -1,0 +1,14 @@
+E:\backend course\session4\ATM banking system\bin\Debug\net8.0\ATM banking system.exe
+E:\backend course\session4\ATM banking system\bin\Debug\net8.0\ATM banking system.deps.json
+E:\backend course\session4\ATM banking system\bin\Debug\net8.0\ATM banking system.runtimeconfig.json
+E:\backend course\session4\ATM banking system\bin\Debug\net8.0\ATM banking system.dll
+E:\backend course\session4\ATM banking system\bin\Debug\net8.0\ATM banking system.pdb
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ATM banking system.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ATM banking system.AssemblyInfoInputs.cache
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ATM banking system.AssemblyInfo.cs
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ATM banking system.csproj.CoreCompileInputs.cache
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ATM banking system.dll
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\refint\ATM banking system.dll
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ATM banking system.pdb
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ATM banking system.genruntimeconfig.cache
+E:\backend course\session4\ATM banking system\obj\Debug\net8.0\ref\ATM banking system.dll

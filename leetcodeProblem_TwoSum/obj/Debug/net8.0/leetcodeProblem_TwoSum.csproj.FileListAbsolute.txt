@@ -1,0 +1,14 @@
+E:\backend course\session4\leetcodeProblem_TwoSum\bin\Debug\net8.0\leetcodeProblem_TwoSum.exe
+E:\backend course\session4\leetcodeProblem_TwoSum\bin\Debug\net8.0\leetcodeProblem_TwoSum.deps.json
+E:\backend course\session4\leetcodeProblem_TwoSum\bin\Debug\net8.0\leetcodeProblem_TwoSum.runtimeconfig.json
+E:\backend course\session4\leetcodeProblem_TwoSum\bin\Debug\net8.0\leetcodeProblem_TwoSum.dll
+E:\backend course\session4\leetcodeProblem_TwoSum\bin\Debug\net8.0\leetcodeProblem_TwoSum.pdb
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\leetcodeProblem_TwoSum.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\leetcodeProblem_TwoSum.AssemblyInfoInputs.cache
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\leetcodeProblem_TwoSum.AssemblyInfo.cs
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\leetcodeProblem_TwoSum.csproj.CoreCompileInputs.cache
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\leetcodeProblem_TwoSum.dll
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\refint\leetcodeProblem_TwoSum.dll
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\leetcodeProblem_TwoSum.pdb
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\leetcodeProblem_TwoSum.genruntimeconfig.cache
+E:\backend course\session4\leetcodeProblem_TwoSum\obj\Debug\net8.0\ref\leetcodeProblem_TwoSum.dll
